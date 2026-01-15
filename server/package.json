@@ -1,0 +1,7 @@
+{
+  "name": "quiz-server",
+  "type": "module",
+  "dependencies": {
+    "socket.io": "^4.7.5"
+  }
+}
